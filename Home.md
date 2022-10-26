@@ -35,6 +35,9 @@ print (A);
 print (a);
 
 
+Las variables pueden comenzar por guion bajo, o letras mayusculas o minusculas.
+no se pueden usar guiones medios. 
+
 
 
 
