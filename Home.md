@@ -108,16 +108,54 @@ print("Numeros" , x, " " y, " ", t);
 
 
 
-Para imprimir datos tambien se puede utilizar el operador + para poder
-concatenar datos:
+Para imprimir datos tambien se puede utilizar 
+el operador + para poder concatenar datos:
+
+
 
 
 n1= "samuel";
+
 ap1="reyes";
+
 ap2="iglesias";
 
 
+
+
 print(n1 + " " + ap1 + " " + ap2)
+
+
+
+
+
+Si lo que estamos imprimiento son valores numericos
+el valor de concatenacion + funciona como operador aritmetico de 
+suma, a menos que le agreguemos comillas concatenadas:
+
+
+por ejemplo:
+
+
+x= 1;
+
+y=2;
+
+print(x+y);//operador usado matematicamente
+
+print(x + " " + y); //esto nos dara una salida de error.
+
+print(str(x) + " " + str(y)); //debemos convertir a str el valor, para que concatene
+
+
+print(x , " " , y); //usado como concatenacion de string o caracteres
+
+
+
+
+
+
+
 
 
 
