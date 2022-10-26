@@ -77,6 +77,25 @@ Asignar un mismo valor a multiples variables:
 a = b = c = 30;
 
 
+Listas o arreglos
+
+listado = ["samuel","santy","gl"]
+
+
+
+Acceder listado en la posicion 0:
+
+name1 = listado[0]
+
+
+
+desempacar en variables los valores:
+
+name1, name2, name3 = listado;
+
+
+
+
 
 
 
