@@ -155,6 +155,43 @@ print(x , " " , y); //usado como concatenacion de string o caracteres
 
 
 
+Como se definen las funciones y como se llaman:
+
+
+def myFunction: print("hello world function";
+
+
+#call the funcion
+
+myFunction(); #this will ouput "hello world function"
+
+
+
+
+
+#uso de funciones en python
+
+
+#definicion de funcion:
+
+def restar(x):
+    uno=1;
+    dos=2;
+    tres=3;
+    return "retorno";
+
+
+def x():
+    print("hello world my friends");
+
+#llamada a funciones
+
+x();
+
+print(restar(10));
+
+
+
 
 
 
