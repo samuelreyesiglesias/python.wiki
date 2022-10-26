@@ -71,6 +71,11 @@ Asignar valores a multiples variables.
 x , y ,z = 10, 20, 30;
 
 
+Asignar un mismo valor a multiples variables:
+
+
+a = b = c = 30;
+
 
 
 
