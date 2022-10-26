@@ -207,6 +207,25 @@ print ("The value of x is: " + str(x));
 
 
 
+#string
+
+stringValue = str("Hola Mundo");
+print("\stringValue contiene el valor:" + stringValue+ " , es una variable de tipo: " + str(type(stringValue)) );
+
+#int
+intNumber = int(100);
+
+print("\nVariable intNumber contiene el valor:", intNumber, " el tipo de dato es", str(type(intNumber)));
+
+#float
+
+floatNumber = float(20.5);
+
+print("\nLa Variable FloatNumber contiene el valor:",floatNumber," el tipo es:",str(type(floatNumber)));
+
+
+
+
 
 
 
