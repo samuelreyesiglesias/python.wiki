@@ -194,6 +194,16 @@ print(restar(10));
 
 
 
+Uso de variables globales:
+
+x  = 100;
+
+def changeNumber ( ):
+    global x;
+    x = 200;
+
+changeNumber();
+print ("The value of x is: " + str(x));
 
 
 
