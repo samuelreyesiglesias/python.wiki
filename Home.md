@@ -14,29 +14,47 @@ python --version
 ... multiple line comment...
 
 Declarar variables: 
+
 x=1;
+
 name = "samuel";
 
+
+
 Especificar tipo:
+
 v = str(1);
+
 v = int(1);
+
 v = float(1);
 
+
 Conocer el tipo de dato de una variable:
+
 print(type(str(1)));
 
 
+
 Python es un lenguaje Case Sensitive:
+
 A=1;
+
 a=2;
+
 #A y a contienen valores diferentes no se sobre escriben.
 
+
 print (A);
+
 print (a);
 
 
-Las variables pueden comenzar por guion bajo, o letras mayusculas o minusculas.
+
+Las variables pueden comenzar por guion bajo, o letras mayúsculas o minúsculas.
+
 no se pueden usar guiones medios. 
+
 
 
 
