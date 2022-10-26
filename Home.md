@@ -58,6 +58,13 @@ no se pueden usar guiones medios.
 
 
 
+PascalCaseVariable =1
+
+snake_case_variable = 2
+
+camelCaseVariable = 3
+
+
 
 
 
