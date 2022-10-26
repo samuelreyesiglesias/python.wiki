@@ -56,7 +56,7 @@ Las variables pueden comenzar por guion bajo, o letras mayúsculas o minúsculas
 no se pueden usar guiones medios. 
 
 
-
+Escritura de variables:
 
 PascalCaseVariable =1
 
@@ -65,6 +65,10 @@ snake_case_variable = 2
 camelCaseVariable = 3
 
 
+
+Asignar valores a multiples variables.
+
+x , y ,z = 10, 20, 30;
 
 
 
