@@ -96,6 +96,41 @@ name1, name2, name3 = listado;
 
 
 
+Impresion o salida multiples variables:
+
+x = 1;
+
+y = 2;
+
+t = 8;
+
+print("Numeros" , x, " " y, " ", t);
+
+
+
+Para imprimir datos tambien se puede utilizar el operador + para poder
+concatenar datos:
+
+
+n1= "samuel";
+ap1="reyes";
+ap2="iglesias";
+
+
+print(n1 + " " + ap1 + " " + ap2)
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
