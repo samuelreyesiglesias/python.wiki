@@ -285,11 +285,18 @@ print("The variable Bool2 is:",Bool2 ," the data type is:",str(type(Bool2)))
 setNumbers = set((1,2,3,4,5));
 print("The variable setNumbers is:",setNumbers, " the data type is:",str(type(setNumbers)))
 
-
+#asi utilizamos el for
 for n in setNumbers:
     print("number:" + str(n))
 
 
+#ejemplo de como se utiliza frozenset y un for para recorrer:
+#el frozenset es un tipo de set de constantes que no pueden repetirse:
+
+numbersFrozenset = frozenset([1,2,3,6,6,7,7,7,7,7]);
+for n in numbersFrozenset:
+    print("Printing frozenset",str(n));
+    
 
 
 
