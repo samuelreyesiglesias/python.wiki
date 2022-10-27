@@ -302,6 +302,15 @@ for n in numbersFrozenset:
 
 
 
+#import random library
+import random;
+
+#use of random..
+intrandom = random.randrange(1,5);
+print("Random values:",intrandom);
+
+
+
 
 
 
