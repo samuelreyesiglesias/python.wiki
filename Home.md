@@ -226,6 +226,68 @@ print("\nLa Variable FloatNumber contiene el valor:",floatNumber," el tipo es:",
 
 
 
+#Tipos de dato complex o complejo
+#python complex cpmplejo...5j
+ComplexValue = 6j;
+print("Variable ComplexValue : ",ComplexValue," the data type is " + str(type(ComplexValue)));
+
+#complex value
+ComplexValue2 = 4+5j;
+print ("The result of the complexVariable is:" , ComplexValue2);
+
+
+#list data type
+VariableLista = list(("uno","dos","tres"));
+print("The value of the VariableLista is:", VariableLista," the data type is:", str(type(VariableLista)));
+
+
+#tupla data type
+numbers = tuple(("one","two","three"));
+print ("The variable numbers have the value:",numbers," the data type is:",str(type(numbers)));
+
+
+#range data type
+rangeX = range(5);
+rangeX =[6,2,3,4,5];
+print("The range variable is:", rangeX , " and we can access the index 0:" , rangeX[0], " , the datatype is: " , str(type(rangeX)));
+
+
+#dict data type
+PersonalData = dict(name = "samuel",genero = "masculino",estadoCivil="casado");
+print("The variable Personal have the value:", PersonalData, " the data type is:",str(type(PersonalData)));
+print("To access a value of the PersonalData Variable is:", PersonalData["name"]);
+
+
+#set data type
+setDataTypeCities=set(("San Salvador","Tegucigalpa","Guatemala","San Jose","Managua"))
+print("The variable setDataTypeCities the value is:", setDataTypeCities, " the data type is:", setDataTypeCities);
+
+
+#frozenset datatype
+frozensetDatatype=frozenset((1,2));
+print( "the frozensetDatatype:",frozensetDatatype, "  type is:", str(type(frozensetDatatype)));
+
+#the frozenset can be use like a key in a dictionary.
+d = {frozensetDatatype:"Valor obtenido"}
+print(d, " datatype is:" , str((type(d))));
+
+ 
+BooleanType=bool(6);
+Bool2 = True;
+
+print("The variable BooleanType is:",BooleanType ," the data type is:",str(type(BooleanType)))
+print("The variable Bool2 is:",Bool2 ," the data type is:",str(type(Bool2)))
+
+
+
+#Al crear tipos de datos set ...se crean asi set((1,3,4,5)) o asi set([1,2,3,4,5])
+
+setNumbers = set((1,2,3,4,5));
+print("The variable setNumbers is:",setNumbers, " the data type is:",str(type(setNumbers)))
+
+
+for n in setNumbers:
+    print("number:" + str(n))
 
 
 
